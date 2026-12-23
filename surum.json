@@ -1,10 +1,9 @@
 {
- "surum": "2026.12.24-23",
- "dosya": "Kutbilig_2026-12-24_v23.zip",
- "boyut": 2511385,
- "sha256": "afa74a855375f627d9dfda5e02fa7415da355d40b339b0708dabd7406981888e",
+ "surum": "2026.12.24-24",
+ "dosya": "Kutbilig_2026-12-24_v24.zip",
+ "boyut": 2516100,
+ "sha256": "90ea74bbef77f1e35e61928700ee363d3812a422e0eb1cb85fce611a89af7944",
  "yenilik": [
-  "Bağlantılar (MCP): sohbetteki model Blender, GitHub gibi programlarını kullanabiliyor, her adımı sana soruyor",
-  "Eklentiler: GitHub adresini yapıştır, içindeki uzmanlıkları ekip kullansın"
+  "Kullanma kılavuzu: Ayarlar sayfasında"
  ]
 }
