@@ -1,13 +1,11 @@
 {
- "surum": "2026.12.24-19",
- "dosya": "Kutbilig_2026-12-24_v19.zip",
- "boyut": 2455442,
- "sha256": "91e1cf7f050f72b425cf2cdf1c8bce55aa6376ec208ec381cf7625a729681dfa",
+ "surum": "2026.12.24-20",
+ "dosya": "Kutbilig_2026-12-24_v20.zip",
+ "boyut": 2465647,
+ "sha256": "b79aac742554408fd2d65f23fe4bee7a384dae9af12bb19ccb061ff82aef3ca6",
  "yenilik": [
-  "Program her çalıştığında o hâli saklanıyor, tek tıkla geri dönülüyor",
-  "Bilgisayarına büyük gelen model sorulmadan açılmıyor, kart aşırı ısınırsa duruyor",
-  "Modelin kendi önerdiği ayarlar kendiliğinden kullanılıyor; Yaratıcı, Dengeli, Kesin seçimi",
-  "Gece görünümü, klasör seçimi, kendiliğinden güncelleme, geri bildirim düğmesi",
-  "Önerilerde sansürsüz Qwen Coder"
+  "Yeni diller: C#, Rust ve JavaScript (web sayfası)",
+  "Eksik derleyici varsa sana sorup Windows'un kendi paket yöneticisiyle kuruyor",
+  "Web sayfaları görünmeyen tarayıcıda denenip düğmelerine basılıyor"
  ]
 }
