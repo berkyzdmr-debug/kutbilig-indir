@@ -4,6 +4,14 @@
  "boyut": 2516100,
  "sha256": "90ea74bbef77f1e35e61928700ee363d3812a422e0eb1cb85fce611a89af7944",
  "yenilik": [
-  "Kullanma kılavuzu: Ayarlar sayfasında"
+  "Planlayıcı ve ekip ayrı model kullanabiliyor; küçük kartlar için iş küçük parçalara bölünüyor",
+  "C#, Rust ve JavaScript (web sayfası); eksik derleyici sana sorularak kuruluyor",
+  "Test ajanı ekran görüntülerine bakıyor; istersen programlar kapalı alanda (Windows Sandbox) deneniyor",
+  "Çalışan sürümler saklanıyor, tek tıkla geri dönülüyor",
+  "Bilgisayara büyük gelen model için uyarı, kart aşırı ısınırsa durdurma",
+  "Önerilerde sansürsüz Qwen Coder; modelin önerdiği ayarlar kendiliğinden kullanılıyor",
+  "Konuşarak yazma, sesli okuma, yazıdan resim çizme",
+  "Bağlantılar (Blender, GitHub) ve GitHub'dan eklentiler",
+  "Gece görünümü, klasörler, güncelleme seçimi, geri bildirim, kullanma kılavuzu"
  ]
 }
