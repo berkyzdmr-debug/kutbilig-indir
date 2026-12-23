@@ -19,7 +19,7 @@ Yerel yapay zekâ modelleri güçlü, ama tek başlarına bırakılınca çoğu 
 ### Ne yapar?
 - **Altı kişilik ekip:** bir planlayıcı, üç kodlayıcı, bir kontrolcü, bir test ajanı. Hepsini aynı masada çalışırken izlersin.
 - **Önce plan, sonra kod:** Sen onaylamadan kod yazılmaz.
-- **Dener, sonra teslim eder:** Yazılan programı senden izin alarak açar. Python ve C++ projeleri yapar.
+- **Dener, sonra teslim eder:** Yazılan programı senden izin alarak açar, düğmelerine kendisi basar; kapanır ya da donarsa ekibe düzelttirmeye çalışır. Python ve C++ projeleri yapar.
 - **Yerelde çalışır:** Model senin ekran kartında çalışır. İnternet yalnızca model ararken ya da indirirken, kurulumda, güncellemeye bakarken ve gerekli paketler kurulurken kullanılır.
 - **Model bulur:** Uygulama içinden model arar, kartına uyup uymadığını söyler, indirir.
 - **14 dil,** Türk motifleriyle hazırlanmış bir arayüz ve sade sohbet.
@@ -53,7 +53,7 @@ Local AI models are capable, but left alone they often say "done" when they are 
 ### What it does
 - **A team of six:** a planner, three coders, a reviewer and a tester, all visible at one table.
 - **Plan first, code second:** nothing is written until you approve.
-- **Tries before it delivers:** opens the finished program, with your permission. Builds Python and C++ projects.
+- **Tries before it delivers:** opens the finished program with your permission and presses its buttons; if it closes or freezes, the team tries to fix it. Builds Python and C++ projects.
 - **Runs locally:** the model runs on your own graphics card. The internet is used only to search for or download models, for setup, to check for updates and to install needed packages.
 - **Finds models:** search, see whether a model fits your card, and download it inside the app.
 - **14 languages,** plain chat, and an interface built on Turkish motifs.

@@ -1,12 +1,13 @@
 {
- "surum": "2026.12.23-14",
- "dosya": "Kutbilig_2026-12-23_v14.zip",
- "boyut": 2412163,
- "sha256": "0197793dd647554707fd8cefad20bb8fce9c47e5dc6f47eb5505f665279e28b1",
+ "surum": "2026.12.23-15",
+ "dosya": "Kutbilig_2026-12-23_v15.zip",
+ "boyut": 2430287,
+ "sha256": "5e645136b31e752fecb188e19395e14bbb934e66e802ce8f4d8b631fcb5ef8ca",
  "yenilik": [
-  "İş, kayıt dosyası kilitlendi diye durmuyor",
-  "Uzun dosyalarda yalnız değişen yer yazılıyor, düzeltmeler çok daha kısa sürer",
-  "Kontrolcü programı bozan öneriyi yeniden yapmıyor",
-  "Ekibin eklediği fonksiyonlar başlık dosyasına kendiliğinden işleniyor"
+  "Kutbilig programın düğmelerine kendisi basıp deniyor",
+  "Basınca kapanan, çöken ya da donan programı ekibe düzelttiriyor",
+  "Denerken programın açıldığı ekranın kenarında yumuşak bir ışık yanıyor",
+  "Denemede çekilen pencere resimleri Dosyalar'da",
+  "Program sen kullanırken çökerse yerini kaydediyor"
  ]
 }
