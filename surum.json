@@ -1,10 +1,11 @@
 {
- "surum": "2026.12.24-21",
- "dosya": "Kutbilig_2026-12-24_v21.zip",
- "boyut": 2474229,
- "sha256": "c3549e815ef3ed8387bebfbfc6fbd663a7fe1eff4f7153810a0ba11284dc92eb",
+ "surum": "2026.12.24-22",
+ "dosya": "Kutbilig_2026-12-24_v22.zip",
+ "boyut": 2491748,
+ "sha256": "2e4c0dd9b2a69e295b63cb4d3095ac926229e35f1cb75ab984c8220f1fb9487b",
  "yenilik": [
-  "Test ajanı denemedeki ekran görüntülerine bakıp istediklerin görünüyor mu diye kontrol ediyor (resim desteği açıksa)",
-  "Programlar istersen kapalı alanda (Windows Sandbox) deneniyor, dosyalarına dokunamıyor"
+  "Konuşarak yazma: mikrofon düğmesine bas, konuş, yazıya dönsün. Ses bilgisayarından çıkmaz",
+  "Cevapları sesli okuma",
+  "Yazıdan resim çizme (Ayarlar, Araçlar)"
  ]
 }
