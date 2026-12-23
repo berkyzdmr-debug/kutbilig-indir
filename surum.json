@@ -1,11 +1,10 @@
 {
- "surum": "2026.12.24-22",
- "dosya": "Kutbilig_2026-12-24_v22.zip",
- "boyut": 2491748,
- "sha256": "2e4c0dd9b2a69e295b63cb4d3095ac926229e35f1cb75ab984c8220f1fb9487b",
+ "surum": "2026.12.24-23",
+ "dosya": "Kutbilig_2026-12-24_v23.zip",
+ "boyut": 2511385,
+ "sha256": "afa74a855375f627d9dfda5e02fa7415da355d40b339b0708dabd7406981888e",
  "yenilik": [
-  "Konuşarak yazma: mikrofon düğmesine bas, konuş, yazıya dönsün. Ses bilgisayarından çıkmaz",
-  "Cevapları sesli okuma",
-  "Yazıdan resim çizme (Ayarlar, Araçlar)"
+  "Bağlantılar (MCP): sohbetteki model Blender, GitHub gibi programlarını kullanabiliyor, her adımı sana soruyor",
+  "Eklentiler: GitHub adresini yapıştır, içindeki uzmanlıkları ekip kullansın"
  ]
 }
