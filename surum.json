@@ -1,11 +1,10 @@
 {
- "surum": "2026.12.24-20",
- "dosya": "Kutbilig_2026-12-24_v20.zip",
- "boyut": 2465647,
- "sha256": "b79aac742554408fd2d65f23fe4bee7a384dae9af12bb19ccb061ff82aef3ca6",
+ "surum": "2026.12.24-21",
+ "dosya": "Kutbilig_2026-12-24_v21.zip",
+ "boyut": 2474229,
+ "sha256": "c3549e815ef3ed8387bebfbfc6fbd663a7fe1eff4f7153810a0ba11284dc92eb",
  "yenilik": [
-  "Yeni diller: C#, Rust ve JavaScript (web sayfası)",
-  "Eksik derleyici varsa sana sorup Windows'un kendi paket yöneticisiyle kuruyor",
-  "Web sayfaları görünmeyen tarayıcıda denenip düğmelerine basılıyor"
+  "Test ajanı denemedeki ekran görüntülerine bakıp istediklerin görünüyor mu diye kontrol ediyor (resim desteği açıksa)",
+  "Programlar istersen kapalı alanda (Windows Sandbox) deneniyor, dosyalarına dokunamıyor"
  ]
 }
