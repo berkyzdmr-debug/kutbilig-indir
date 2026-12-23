@@ -1,12 +1,11 @@
 {
- "surum": "2026.12.24-17",
- "dosya": "Kutbilig_2026-12-24_v17.zip",
- "boyut": 2435518,
- "sha256": "1b46ddd16087f14448976fd24920c7b09d9580d0a8c54def0e3d13bb94e6412b",
+ "surum": "2026.12.24-18",
+ "dosya": "Kutbilig_2026-12-24_v18.zip",
+ "boyut": 2438886,
+ "sha256": "7afaf8525db9c56a4f1f375d60023b142cd5ffd886c326203f40b9bd81294c3a",
  "yenilik": [
-  "Bilgisayarına uygun modeller: Qwen dışında Gemma, GPT-OSS, Mistral ve başka aileler de öneriliyor",
-  "Model karta yüklenince RAM'de yer tutmuyor, bilgisayar daha az kasar",
-  "Programı açınca arkasında siyah CMD penceresi kalmıyor",
-  "Yazdığın istek plana ve kodlayıcıya kendi sözlerinle gidiyor"
+  "Planlayıcı ve ekip ayrı model kullanabiliyor (Ayarlar, Ekip)",
+  "Bir hatada kaç kez deneneceğini sen seçiyorsun",
+  "Küçük kartlar için iş küçük parçalara bölünüyor"
  ]
 }
