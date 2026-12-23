@@ -1,11 +1,12 @@
 {
- "surum": "2026.12.23-13",
- "dosya": "Kutbilig_2026-12-23_v13.zip",
- "boyut": 2409326,
- "sha256": "a2eeaa25d3bdcf1dd3a209a1f7a38887eeaddfb6462b620fa53fe2d4d444c021",
+ "surum": "2026.12.23-14",
+ "dosya": "Kutbilig_2026-12-23_v14.zip",
+ "boyut": 2412163,
+ "sha256": "0197793dd647554707fd8cefad20bb8fce9c47e5dc6f47eb5505f665279e28b1",
  "yenilik": [
-  "Uygulama içinden güncelleme",
-  "Sürüm numarası sol altta",
-  "Ana sohbet ile planlayıcı penceresi artık aynı"
+  "İş, kayıt dosyası kilitlendi diye durmuyor",
+  "Uzun dosyalarda yalnız değişen yer yazılıyor, düzeltmeler çok daha kısa sürer",
+  "Kontrolcü programı bozan öneriyi yeniden yapmıyor",
+  "Ekibin eklediği fonksiyonlar başlık dosyasına kendiliğinden işleniyor"
  ]
 }
