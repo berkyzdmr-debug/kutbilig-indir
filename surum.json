@@ -1,13 +1,12 @@
 {
- "surum": "2026.12.24-16",
- "dosya": "Kutbilig_2026-12-24_v16.zip",
- "boyut": 2432029,
- "sha256": "850e1a7413567f61d098dba626b24470d3e9c08e8ed590970c4f9acaf28226b1",
+ "surum": "2026.12.24-17",
+ "dosya": "Kutbilig_2026-12-24_v17.zip",
+ "boyut": 2435518,
+ "sha256": "1b46ddd16087f14448976fd24920c7b09d9580d0a8c54def0e3d13bb94e6412b",
  "yenilik": [
+  "Bilgisayarına uygun modeller: Qwen dışında Gemma, GPT-OSS, Mistral ve başka aileler de öneriliyor",
   "Model karta yüklenince RAM'de yer tutmuyor, bilgisayar daha az kasar",
   "Programı açınca arkasında siyah CMD penceresi kalmıyor",
-  "Yazdığın istek plana ve kodlayıcıya kendi sözlerinle gidiyor, çevrilmiyor",
-  "Derleme bilgisayarı daha az yoruyor",
-  "Bellek uyarısı en çok yer tutan programları gösteriyor"
+  "Yazdığın istek plana ve kodlayıcıya kendi sözlerinle gidiyor"
  ]
 }
