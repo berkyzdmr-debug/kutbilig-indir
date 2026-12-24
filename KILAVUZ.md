@@ -50,6 +50,13 @@ Yazı kutusundaki mikrofon düğmesine bas, konuş, bitince yeniden bas. Yazı k
 
 İkisini de yalnız güvendiğin kaynaklardan ekle.
 
+### Canlı görünüm
+Ekip masası canlıdır, dokunmayı dene. Planlayıcının kasketine, kulağındaki kaleme ya da yüzüne tıkla. Masada bir ajana tıklayıp yanına yaklaş, sonra başına dokun. Öndeki kendi çayına tıklarsan boştaki ajanlar seninle çay içer.
+
+Ekip masada çalışırken hafif bir uğultu ve klavye sesi duyulur, onaylayınca mühür, iş bitince bağlama sesi gelir. İstemezsen **Ayarlar** sayfasında **Küçük sesler** ayarını **Hayır** yap.
+
+Model çalışırken görünüm kendini kısar, uzun süre dokunmazsan durur. Ekran kartında ne kadar yer tuttuğu **Ayarlar** sayfasında yazar. Kartın tamamını modele bırakmak için **Canlı görünüm** ayarını **Kapalı** yap ve Kutbilig'i kapatıp aç.
+
 ### İşe yarayan ayarlar
 - **Planlayıcının modeli:** planı bir model, kodu başka bir model yazabilir.
 - **Bir hatada kaç kez denesin:** sayı büyüdükçe iş uzar, düzelme ihtimali artar.
@@ -117,6 +124,13 @@ Go to **Settings**, **Tools**, **Draw a picture** and describe it. The language 
 - **Plugins:** paste a GitHub address and the team uses the skills inside. Programs in a plugin are never run.
 
 Add both only from sources you trust.
+
+### The living view
+The team table is alive, so try touching it. Click the planner's hard hat, the pencil behind his ear, or his face. Click an agent at the table to move closer, then touch their head. Click your own tea at the front and the idle agents drink tea with you.
+
+While the team works at the table you hear a faint murmur and typing; approving stamps a seal and a finished job plays a note on the bağlama. To turn them off, set **Small sounds** to **No** in **Settings**.
+
+The view scales itself down while the model works and stops when you leave it alone. **Settings** shows how much of the graphics card it uses. To leave the whole card to the model, set **Living view** to **Off**, then close and reopen Kutbilig.
 
 ### Useful settings
 - **Planner model:** one model can plan while another writes the code.
