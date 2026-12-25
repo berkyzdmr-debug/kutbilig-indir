@@ -1,15 +1,11 @@
 {
- "surum": "2026.12.24-25",
- "dosya": "Kutbilig_2026-12-24_v25.zip",
- "boyut": 5381862,
- "sha256": "ace071245eaab6af00dd379cabba04457175c2b1aa17c380a71eba422a128e55",
+ "surum": "2026.12.25-26",
+ "dosya": "Kutbilig_2026-12-25_v26.zip",
+ "boyut": 5382571,
+ "sha256": "f553faea5a2c5482103b787ac99c109c180aed63216fdb1c89937264026a4ea7",
  "yenilik": [
-  "Canlı arayüz: ekip masası ve planlayıcı üç boyutlu. Kasketine, kalemine, yüzüne dokun; masada ajanların yanına yaklaş",
-  "Küçük sesler: mühür, bağlama, çay, kalem, masada hafif uğultu ve klavye. Ayarlar'dan kapanır",
-  "Canlı arayüz ekran kartından biraz yer kullanır, ne kadar olduğu Ayarlar'da yazar. Kapatıp yeniden açarsan kartın tamamı modele kalır",
-  "Deneme düzeltildi: Kutbilig, birden çok penceresi olan programı kendisi kapatıp \"program kapandı\" demiyor",
-  "Program açılışta aynı adla iki pencere açıyorsa fark ediliyor ve teke indirtiliyor",
-  "Kontrolcü bir şeyi değiştirtmeden önce kodun kendisine bakıyor, çalışan yer boş yere değişmiyor",
-  "Konsol penceresi ve derleme maddeleri program dosyasına bakılarak doğrulanıyor"
+  "Canlı görünüm ekran kartı doluyken açılamazsa artık vazgeçmiyor, kendiliğinden yeniden deniyor",
+  "Model yerleşirken canlı görünüme de yer bırakılıyor",
+  "Canlı görünüm açılamazsa nedeni hata raporunda yazıyor"
  ]
 }
